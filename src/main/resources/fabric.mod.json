@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "trapsmp",
+  "version": "${version}",
+  "name": "TrapSMP",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "GPL-3.0",
+  "icon": "assets/trapsmp/icon.png",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "io.github.fix448.trapsmp.Main"
+    ]
+  },
+  "mixins": [
+    "trapsmp.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
